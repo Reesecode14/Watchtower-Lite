@@ -61,11 +61,11 @@ timestamped results to a local log file.
 
 ### Warning Message
 
-![Warning message test](screenshots/Warning message.png)
+![Warning message test](screenshots/warning-message.png)
 
 ### Error Offline Test
 
-![Error Offline Test](screenshots/ERROR OFFLINE.png)
+![Error Offline Test](screenshots/error-offline.png)
 
 ## Status Definitions
 
